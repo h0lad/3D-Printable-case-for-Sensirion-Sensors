@@ -9,6 +9,8 @@ I've spent sone time optimizing the airflow so the exhaust doesn't feed back int
 
 It can be 3D printed for roughly 10-20€.
 
+The device can be powered bei a round 5V DC plug. It has a button (M10) for initiating pairing with a potential Zigbee stack.
+
 ## Printed parts
 
 | # | Part | File | Size (mm) |
