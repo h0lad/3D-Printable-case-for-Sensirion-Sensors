@@ -1,3 +1,6 @@
+![Case A: still air](img/product_front_left.png)
+
+
 # Airflow optimized 3D-Printable Case for Sensirion SEN Sensors
 
 This box is a 3D printable (PLA) box for Sensirion SEN sensors. 
