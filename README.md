@@ -33,11 +33,11 @@ The device can be powered bei a round 5V DC plug. It has a button (M10) for init
 Follow the step renders in `img/` (`assembly_1_hood.png` --- `assembly_6_back_plate.png`):
 
 1. Fit the exhaust hood to the front shell.
-2. Fit the side button (wires soldered first, no nut — the back plate fork retains it).
-3. Fit the jacks (RP-SMA in the roof, DC jack in the shell bottom with its nut inside).
-4. Seat the SEN69C module.
-5. Fit the XIAO ESP32-C6 and wire it up per the schematic.
-6. Fit the back plate and mount the case on the wall.
+2. Fit the side button
+3. Fit the jacks
+4. Seat the SEN69C module
+5. Fit the XIAO ESP32-C6 and wire it up per the schematic
+6. Fit the back plate and mount the case on the wall
 
 ## Airflow simulation
 
