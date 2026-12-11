@@ -21,7 +21,7 @@ The device can be powered bei a round 5V DC plug. It has a button (M10) for init
 
 ## Electronics
 
-- Sensirion SEN69C module, JST-GH 6-pin connector
+- Sensirion SEN62/SEN66/SEN68/SEN69 module, JST-GH 6-pin connector
 - Seeed XIAO ESP32-C6, I²C at 100 kHz (D9 = SCL, D10 = SDA), 2 × 4.7 kΩ pull-ups to 3V3
 - Cheap 5V<->3.3V regulator
 - RP-SMA jack in the roof, connected to the XIAO's U.FL via a pigtail
