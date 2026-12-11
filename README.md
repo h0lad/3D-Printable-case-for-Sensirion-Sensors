@@ -1,4 +1,4 @@
-![Case A: still air](img/product_front_left.png)
+![Case A: still air](img/product_wall.png)
 
 
 # Airflow optimized 3D-Printable Case for Sensirion SEN Sensors
