@@ -28,6 +28,10 @@ The device can be powered bei a round 5V DC plug. It has a button (M10) for init
 - Pairing button: stainless momentary panel button, M10 × 0.5 thread, Ø 14 mm flat head, ~22 mm long
 - DC power socket: panel-mount DC-099 barrel jack, 5.5 × 2.1 mm
 
+## Wiring 
+
+![Wiring](img/sim_wiring_schematic.png)
+
 ## Assembly
 
 Follow the step renders in `img/` (`assembly_1_hood.png` --- `assembly_6_back_plate.png`):
