@@ -32,6 +32,10 @@ The device can be powered bei a round 5V DC plug. It has a button (M10) for init
 
 ![Wiring](img/sim_wiring_schematic.png)
 
+## Firmware
+
+[zigbee_sensirion_sen6x_router_sensor](https://github.com/h0lad/zigbee_sensirion_sen6x_router_sensor)
+
 ## Assembly
 
 Follow the step renders in `img/` (`assembly_1_hood.png` --- `assembly_6_back_plate.png`):
