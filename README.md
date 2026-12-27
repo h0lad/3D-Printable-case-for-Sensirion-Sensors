@@ -22,12 +22,13 @@ The device can be powered bei a round 5V DC plug. It has a button (M10) for init
 ## Electronics
 
 - Sensirion SEN62/SEN66/SEN68/SEN69 module, JST-GH 6-pin connector
-- Seeed XIAO ESP32-C6, I²C at 100 kHz (D9 = SCL, D10 = SDA), 2 × 4.7 kΩ pull-ups to 3V3
+- Seeed XIAO ESP32-C6, I²C at 100 kHz (D9 = SCL, D10 = SDA), 2 x 4.7 kΩ pull-ups to 3V3
 - Cheap 5V<->3.3V regulator
-- RP-SMA jack in the roof, connected to the XIAO's U.FL via a pigtail
-- Pairing button: stainless momentary panel button, M10 × 0.5 thread, Ø 14 mm flat head, ~22 mm long
-- DC power socket: panel-mount DC-099 barrel jack, 5.5 × 2.1 mm
-
+- 1x roof-mounted RP-SMA bulkhead jack with 1/4″-36 UNS thread and fixing nut, connected to the XIAO’s U.FL socket via a pigtail cable.
+- 1x Pairing button: stainless momentary panel button, M10 x 0.5 thread, Ø 14 mm flat head, ~22 mm long
+- 1x DC power socket: panel-mount DC-099 barrel jack, 5.5 x 2.1 mm, for an Ø 11 mm mounting hole, supplied with fixing nut.
+- 4x stainless steel Phillips countersunk self-tapping screws, Ø 3.5 mm x 9.5 mm overall length, with Ø 7 mm heads.
+  
 ## Wiring 
 
 ![Wiring](img/sim_wiring_schematic.png)
