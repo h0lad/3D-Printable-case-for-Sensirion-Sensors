@@ -35,7 +35,7 @@ The device can be powered bei a round 5V DC plug. It has a button (M10) for init
 
 ## Firmware
 
-[zigbee_sensirion_sen6x_sensor_fw(https://github.com/h0lad/zigbee_sensirion_sen6x_sensor_fw)
+[zigbee_sensirion_sen6x_sensor_fw](https://github.com/h0lad/zigbee_sensirion_sen6x_sensor_fw)
 
 ## Assembly
 
